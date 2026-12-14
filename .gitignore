@@ -1,0 +1,78 @@
+
+# ==================================================
+# 1. DONNEES BRUTES INSEE ET FRANCE TRAVAIL
+# ==================================================
+
+# Fichiers de données téléchargés
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.xls
+data/raw/*.zip
+
+# Conserver la documentation des sources
+!data/raw/SOURCES.md
+
+
+# ==================================================
+# 2. VARIABLES D'ENVIRONNEMENT ET INFORMATIONS SENSIBLES
+# ==================================================
+
+.env
+.env.*
+!.env.example
+
+
+# ==================================================
+# 3. BASES DE DONNEES ET SAUVEGARDES POSTGRESQL
+# ==================================================
+
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+*.bak
+
+# Sauvegardes compressées
+*.sql.gz
+*.tar
+
+
+# ==================================================
+# 4. FICHIERS LOGS ET TEMPORAIRES
+# ==================================================
+
+*.log
+*.tmp
+*.temp
+~$*
+
+logs/
+tmp/
+temp/
+
+
+# ==================================================
+# 5. CONFIGURATION LOCALE POSTGRESQL
+# ==================================================
+
+postgresql.conf
+pg_hba.conf
+pg_ident.conf
+
+
+# ==================================================
+# 6. SYSTEME D'EXPLOITATION
+# ==================================================
+
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+
+# ==================================================
+# 7. EDITEURS ET ENVIRONNEMENTS DE DEVELOPPEMENT
+# ==================================================
+
+.vscode/
+.idea/
